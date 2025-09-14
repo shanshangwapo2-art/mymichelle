@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>For My Girlfriend</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ffe6f0;
+            color: #333;
+            text-align: center;
+            padding: 40px;
+            margin: 0;
+        }
+        h1 {
+            color: #d6336c;
+            font-size: 3em;
+        }
+                h3 {
+            color: #d6336c;
+            font-size: 2em;
+        }
+        img {
+            max-width: 300px;
+            width: 80%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 15px rgba(214, 51, 108, 0.4);
+            margin-bottom: 30px;
+        }
+        p {
+            font-size: 1.5em;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.4;
+        }
+        button {
+            background-color: #d6336c;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #b02a4f;
+        }
+        .gallery {
+            display: none;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 800px;
+            margin: 30px auto 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>To My Dearest Girlfriend</h1>
+    <h3>Happy 3rd Anniversary</h3>
+    <img src="photo.jpg" alt="Photo of my girlfriend" />
+    <p>You are the light of my life and the reason for my smile every day. This page is just a small token of my love for you.</p>
+    <button id="toggle-gallery">View More Photos</button>
+    <div id="gallery" class="gallery">
+        <img src="photo1.jpg" alt="Photo 1" />
+        <img src="photo2.jpg" alt="Photo 2" />
+        <img src="photo3.jpg" alt="Photo 3" />
+        <img src="photo4.jpg" alt="Photo 4" />
+        <img src="photo5.jpg" alt="Photo 5" />
+        <img src="photo6.jpg" alt="Photo 6" />
+    </div>
+    <script>
+        document.getElementById('toggle-gallery').addEventListener('click', function() {
+            var gallery = document.getElementById('gallery');
+            gallery.style.display = gallery.style.display === 'none' || gallery.style.display === '' ? 'grid' : 'none';
+        });
+    </script>
+</body>
+</html>
